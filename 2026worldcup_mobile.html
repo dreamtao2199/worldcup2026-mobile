@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026美加墨世界杯赛程表</title>
+    <style>
+        :root {
+            --bg-primary: #1a1a2e;
+            --bg-secondary: #16213e;
+            --bg-card: rgba(255, 255, 255, 0.08);
+            --bg-card-hover: rgba(255, 255, 255, 0.12);
+            --text-primary: #ffffff;
+            --text-secondary: #aaa;
+            --accent: #ffd700;
+            --accent-secondary: rgba(255, 215, 0, 0.3);
+            --border: rgba(255, 215, 0, 0.2);
+            --stage-group: #2ecc71;
+            --stage-r16: #3498db;
+            --stage-r8: #f1c40f;
+            --stage-r4: #e67e22;
+            --stage-semi: #e74c3c;
+            --stage-final: #ffd700;
+        }
+
+        [data-theme="green"] {
+            --bg-primary: #0d3b0d;
+            --bg-secondary: #1a5c1a;
+            --bg-card: rgba(255, 255, 255, 0.1);
+            --bg-card-hover: rgba(255, 255, 255, 0.15);
+            --text-primary: #ffffff;
+            --text-secondary: #a8e6a8;
+            --accent: #90ee90;
+            --accent-secondary: rgba(144, 238, 144, 0.3);
+            --border: rgba(144, 238, 144, 0.3);
+        }
+
+        [data-theme="dark"] {
+            --bg-primary: #000000;
+            --bg-secondary: #0a0a0a;
+            --bg-card: rgba(255, 255, 255, 0.05);
+            --bg-card-hover: rgba(255, 255, 255, 0.1);
+            --text-primary: #ffffff;
+            --text-secondary: #888;
+            --accent: #00ffff;
+            --accent-secondary: rgba(0, 255, 255, 0.3);
+            --border: rgba(0, 255, 255, 0.2);
+            --stage-group: #00ff00;
+            --stage-r16: #00ffff;
+            --stage-r8: #ffff00;
+            --stage-r4: #ff8c00;
+            --stage-semi: #ff00ff;
+            --stage-final: #ff0066;
+        }
+
+        [data-theme="cream"] {
+            --bg-primary: linear-gradient(135deg, #fff8e7 0%, #ffecd2 50%, #fcb69f 100%);
+            --bg-secondary: rgba(255, 248, 231, 0.8);
+            --bg-card: rgba(255, 255, 255, 0.4);
+            --bg-card-hover: rgba(255, 255, 255, 0.6);
+            --text-primary: #5a4a3a;
+            --text-secondary: #8b7355;
+            --accent: #d4a574;
+            --accent-secondary: rgba(212, 165, 116, 0.3);
+            --border: rgba(255, 255, 255, 0.5);
+        }
+
+        [data-theme="pink"] {
+            --bg-primary: linear-gradient(135deg, #ffecd2 0%, #fcb69f 50%, #ee9ca7 100%);
+            --bg-secondary: rgba(255, 236, 210, 0.8);
+            --bg-card: rgba(255, 255, 255, 0.5);
+            --bg-card-hover: rgba(255, 255, 255, 0.7);
+            --text-primary: #6b4c5a;
+            --text-secondary: #9b7b8a;
+            --accent: #ff69b4;
+            --accent-secondary: rgba(255, 105, 180, 0.3);
+            --border: rgba(255, 182, 193, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 20px;
+            background: var(--bg-secondary);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-content {
+            max-width: 1800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .title-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .title-section h1 {
+            font-size: 32px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .title-section .subtitle {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 5px;
+        }
+
+        .theme-switcher {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .theme-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 2px solid var(--border);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .theme-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .theme-btn.active {
+            border-color: var(--accent);
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        .theme-btn[data-theme="classic"] { background: linear-gradient(135deg, #1a1a2e, #ffd700); }
+        .theme-btn[data-theme="green"] { background: linear-gradient(135deg, #0d3b0d, #90ee90); }
+        .theme-btn[data-theme="dark"] { background: linear-gradient(135deg, #000, #00ffff); }
+        .theme-btn[data-theme="cream"] { background: linear-gradient(135deg, #fff8e7, #fcb69f); }
+        .theme-btn[data-theme="pink"] { background: linear-gradient(135deg, #ffecd2, #ff69b4); }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: var(--bg-card);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .main-container {
+            display: flex;
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .date-filter {
+            width: 200px;
+            flex-shrink: 0;
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+            max-height: calc(100vh - 120px);
+            overflow-y: auto;
+        }
+
+        .filter-card {
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+
+        .filter-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--accent);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-title svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .date-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .date-item {
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 13px;
+            background: var(--bg-card);
+            border: 1px solid transparent;
+        }
+
+        .date-item:hover {
+            background: var(--bg-card-hover);
+        }
+
+        .date-item.active {
+            background: var(--accent-secondary);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .matches-section {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .stage-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stage-tab {
+            padding: 10px 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+            font-weight: 600;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+        }
+
+        .stage-tab:hover {
+            background: var(--bg-card-hover);
+        }
+
+        .stage-tab.active {
+            background: var(--accent);
+            color: #000;
+            border-color: var(--accent);
+        }
+
+        .matches-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .match-card {
+            padding: 20px;
+            border-radius: 20px;
+            transition: all 0.3s;
+            border-left: 4px solid var(--stage-group);
+        }
+
+        .match-card:hover {
+            transform: translateX(5px);
+        }
+
+        .match-card.stage-group { border-left-color: var(--stage-group); }
+        .match-card.stage-r16 { border-left-color: var(--stage-r16); }
+        .match-card.stage-r8 { border-left-color: var(--stage-r8); }
+        .match-card.stage-r4 { border-left-color: var(--stage-r4); }
+        .match-card.stage-semi { border-left-color: var(--stage-semi); }
+        .match-card.stage-final { border-left-color: var(--stage-final); border: 2px solid var(--stage-final); }
+
+        .match-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .match-stage {
+            padding: 4px 12px;
+            background: var(--bg-card);
+            border-radius: 12px;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .match-body {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .team {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .team.home { justify-content: flex-end; }
+        .team.away { justify-content: flex-start; }
+
+        .team-flag {
+            width: 36px;
+            height: 24px;
+            border-radius: 4px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+        }
+
+        .team-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .score-input {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .score-box {
+            width: 60px;
+            height: 50px;
+            background: var(--bg-card);
+            border: 2px solid var(--accent-secondary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .score-box input {
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            border: none;
+            color: var(--accent);
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            outline: none;
+        }
+
+        .vs {
+            font-size: 14px;
+            color: var(--text-secondary);
+            font-weight: bold;
+        }
+
+        .match-info {
+            display: flex;
+            gap: 20px;
+            margin-top: 12px;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .match-info-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .match-info-item svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .standings-sidebar {
+            width: 380px;
+            flex-shrink: 0;
+            position: sticky;
+            top: 100px;
+            height: calc(100vh - 120px);
+            overflow-y: auto;
+        }
+
+        .standings-card {
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .standings-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--accent);
+            margin-bottom: 15px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .standings-title svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .group-standings {
+            margin-bottom: 20px;
+        }
+
+        .group-header {
+            padding: 10px;
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 12px 12px 0 0;
+            color: #fff;
+        }
+
+        .group-A .group-header { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+        .group-B .group-header { background: linear-gradient(135deg, #3498db, #2980b9); }
+        .group-C .group-header { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+        .group-D .group-header { background: linear-gradient(135deg, #f39c12, #e67e22); }
+        .group-E .group-header { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+        .group-F .group-header { background: linear-gradient(135deg, #1abc9c, #16a085); }
+        .group-G .group-header { background: linear-gradient(135deg, #e67e22, #d35400); }
+        .group-H .group-header { background: linear-gradient(135deg, #34495e, #2c3e50); }
+        .group-I .group-header { background: linear-gradient(135deg, #16a085, #1abc9c); }
+        .group-J .group-header { background: linear-gradient(135deg, #c0392b, #e74c3c); }
+        .group-K .group-header { background: linear-gradient(135deg, #2980b9, #3498db); }
+        .group-L .group-header { background: linear-gradient(135deg, #27ae60, #2ecc71); }
+
+        .standings-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-card);
+            border-radius: 0 0 12px 12px;
+            overflow: hidden;
+        }
+
+        .standings-table th {
+            padding: 8px 4px;
+            font-size: 10px;
+            background: var(--bg-card-hover);
+            color: var(--text-secondary);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .standings-table td {
+            padding: 8px 4px;
+            font-size: 11px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .standings-table tr:hover {
+            background: var(--bg-card-hover);
+        }
+
+        .standings-table .team-cell {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            justify-content: flex-start;
+            padding-left: 8px;
+        }
+
+        .standings-table .team-flag {
+            width: 20px;
+            height: 14px;
+        }
+
+        .standings-table .rank-1,
+        .standings-table .rank-2 {
+            background: rgba(46, 204, 113, 0.2);
+        }
+
+        .standings-table .rank-3 {
+            background: rgba(241, 196, 15, 0.2);
+        }
+
+        /* 积分榜抽屉 - 移动端 */
+        .standings-drawer {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 70vh;
+            background: var(--bg-secondary);
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            z-index: 1000;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            overflow-y: auto;
+            padding: 20px;
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .standings-drawer.open {
+            transform: translateY(0);
+        }
+
+        .standings-drawer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .standings-drawer-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .standings-drawer-close {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* 积分榜浮动按钮 - 移动端 */
+        .standings-fab {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: #000;
+            border: none;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+            z-index: 999;
+            font-size: 24px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .standings-fab svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        /* 遮罩层 */
+        .drawer-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+
+        .drawer-overlay.show {
+            display: block;
+        }
+
+        /* 控制按钮折叠菜单 - 移动端 */
+        .controls-toggle {
+            display: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            cursor: pointer;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .controls-toggle svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .controls-dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 10px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 10px;
+            flex-direction: column;
+            gap: 8px;
+            min-width: 150px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .controls-dropdown.show {
+            display: flex;
+        }
+
+        .controls-dropdown .btn {
+            width: 100%;
+            justify-content: flex-start;
+        }
+
+        @media (max-width: 1400px) {
+            .standings-sidebar {
+                width: 320px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .main-container {
+                flex-direction: column;
+            }
+
+            .date-filter {
+                position: relative;
+                top: 0;
+                width: 100%;
+                max-height: none;
+            }
+
+            .standings-sidebar {
+                position: relative;
+                top: 0;
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        /* ===== 移动端优化 (768px以下) ===== */
+        @media (max-width: 768px) {
+            .header {
+                padding: 15px;
+            }
+
+            .header-content {
+                flex-wrap: wrap;
+            }
+
+            .title-section h1 {
+                font-size: 22px;
+            }
+
+            .title-section .subtitle {
+                font-size: 11px;
+            }
+
+            .theme-switcher {
+                order: 3;
+                width: 100%;
+                justify-content: center;
+                margin-top: 10px;
+            }
+
+            .theme-btn {
+                width: 32px;
+                height: 32px;
+            }
+
+            /* 控制按钮折叠 */
+            .controls {
+                display: none;
+            }
+
+            .controls-toggle {
+                display: flex;
+            }
+
+            .controls-dropdown {
+                display: none;
+            }
+
+            .controls-dropdown.show {
+                display: flex;
+            }
+
+            .header-content {
+                position: relative;
+            }
+
+            /* 主容器 */
+            .main-container {
+                padding: 15px;
+                gap: 15px;
+            }
+
+            /* 日期筛选器 - 横向滚动 */
+            .date-filter {
+                width: 100%;
+                order: -1;
+            }
+
+            .filter-card {
+                padding: 12px;
+                margin-bottom: 0;
+            }
+
+            .filter-title {
+                display: none;
+            }
+
+            .date-list {
+                flex-direction: row;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                gap: 8px;
+                padding-bottom: 5px;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .date-list::-webkit-scrollbar {
+                display: none;
+            }
+
+            .date-item {
+                flex-shrink: 0;
+                padding: 8px 14px;
+                font-size: 12px;
+                white-space: nowrap;
+            }
+
+            /* 阶段标签 */
+            .stage-tabs {
+                gap: 8px;
+                margin-bottom: 15px;
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                padding-bottom: 5px;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .stage-tabs::-webkit-scrollbar {
+                display: none;
+            }
+
+            .stage-tab {
+                flex-shrink: 0;
+                padding: 8px 16px;
+                font-size: 13px;
+                white-space: nowrap;
+            }
+
+            /* 比赛卡片 - 紧凑化 */
+            .match-card {
+                padding: 15px;
+                border-radius: 15px;
+            }
+
+            .match-header {
+                margin-bottom: 12px;
+                font-size: 11px;
+            }
+
+            .match-stage {
+                padding: 3px 10px;
+                font-size: 11px;
+            }
+
+            .match-body {
+                gap: 12px;
+            }
+
+            .team-name {
+                font-size: 15px;
+            }
+
+            .team-flag {
+                width: 28px;
+                height: 18px;
+            }
+
+            .score-input {
+                gap: 10px;
+            }
+
+            .score-box {
+                width: 50px;
+                height: 42px;
+            }
+
+            .score-box input {
+                font-size: 20px;
+            }
+
+            .vs {
+                font-size: 12px;
+            }
+
+            .match-info {
+                gap: 12px;
+                margin-top: 10px;
+                font-size: 11px;
+            }
+
+            /* 隐藏右侧积分栏 */
+            .standings-sidebar {
+                display: none;
+            }
+
+            /* 显示积分榜浮动按钮 */
+            .standings-fab {
+                display: flex;
+            }
+
+            /* 积分榜抽屉 */
+            .standings-drawer {
+                display: block;
+            }
+
+            /* 积分榜表格适配 */
+            .standings-table th {
+                padding: 6px 3px;
+                font-size: 9px;
+            }
+
+            .standings-table td {
+                padding: 6px 3px;
+                font-size: 10px;
+            }
+
+            .standings-table .team-flag {
+                width: 16px;
+                height: 11px;
+            }
+
+            .group-header {
+                font-size: 14px;
+                padding: 8px;
+            }
+        }
+
+        /* ===== 超小屏幕 (480px以下) ===== */
+        @media (max-width: 480px) {
+            .header {
+                padding: 12px;
+            }
+
+            .title-section h1 {
+                font-size: 18px;
+            }
+
+            .title-section .subtitle {
+                font-size: 10px;
+            }
+
+            .main-container {
+                padding: 12px;
+            }
+
+            .match-card {
+                padding: 12px;
+            }
+
+            .team-name {
+                font-size: 14px;
+            }
+
+            .score-box {
+                width: 45px;
+                height: 38px;
+            }
+
+            .score-box input {
+                font-size: 18px;
+            }
+
+            .standings-fab {
+                width: 50px;
+                height: 50px;
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .standings-fab svg {
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-card);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-secondary);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent);
+        }
+    </style>
+</head>
+<body data-theme="classic">
+    <div class="header">
+        <div class="header-content">
+            <div class="title-section">
+                <div>
+                    <h1>2026美加墨世界杯</h1>
+                    <div class="subtitle">比赛时间：2026年6月11日-7月19日 | 官方用球：TRIONDA 三重浪</div>
+                </div>
+            </div>
+
+            <div class="theme-switcher">
+                <div class="theme-btn active" data-theme="classic" onclick="setTheme('classic')" title="经典世界杯"></div>
+                <div class="theme-btn" data-theme="green" onclick="setTheme('green')" title="绿茵场"></div>
+                <div class="theme-btn" data-theme="dark" onclick="setTheme('dark')" title="暗夜模式"></div>
+                <div class="theme-btn" data-theme="cream" onclick="setTheme('cream')" title="奶油玻璃"></div>
+                <div class="theme-btn" data-theme="pink" onclick="setTheme('pink')" title="柔美粉紫"></div>
+            </div>
+
+            <div class="controls">
+                <button class="btn" onclick="saveData()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17,21 17,13 7,13 7,21"/><polyline points="7,3 7,8 15,8"/></svg>
+                    保存
+                </button>
+                <button class="btn" onclick="loadData()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    导入JSON
+                </button>
+                <button class="btn" onclick="exportJSON()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17,8 12,3 7,8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    导出JSON
+                </button>
+                <button class="btn" onclick="exportExcel()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+                    导出Excel
+                </button>
+                <button class="btn" onclick="clearData()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3,6 5,6 21,6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    清空
+                </button>
+            </div>
+
+            <!-- 移动端控制按钮 -->
+            <button class="controls-toggle" onclick="toggleControls()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+            </button>
+            <div class="controls-dropdown" id="controls-dropdown">
+                <button class="btn" onclick="saveData(); toggleControls();">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17,21 17,13 7,13 7,21"/><polyline points="7,3 7,8 15,8"/></svg>
+                    保存
+                </button>
+                <button class="btn" onclick="loadData(); toggleControls();">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    导入JSON
+                </button>
+                <button class="btn" onclick="exportJSON(); toggleControls();">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17,8 12,3 7,8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    导出JSON
+                </button>
+                <button class="btn" onclick="exportExcel(); toggleControls();">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+                    导出Excel
+                </button>
+                <button class="btn" onclick="clearData(); toggleControls();">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3,6 5,6 21,6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    清空
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="date-filter">
+            <div class="filter-card glass">
+                <div class="filter-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    日期筛选
+                </div>
+                <div class="date-list" id="date-list"></div>
+            </div>
+        </div>
+
+        <div class="matches-section">
+            <div class="stage-tabs" id="stage-tabs"></div>
+            <div class="matches-container glass" id="matches-container"></div>
+        </div>
+
+        <div class="standings-sidebar">
+            <div class="standings-card glass">
+                <div class="standings-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                    小组积分榜
+                </div>
+                <div id="standings-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 积分榜浮动按钮 - 移动端 -->
+    <button class="standings-fab" onclick="openStandingsDrawer()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+    </button>
+
+    <!-- 遮罩层 -->
+    <div class="drawer-overlay" id="drawer-overlay" onclick="closeStandingsDrawer()"></div>
+
+    <!-- 积分榜抽屉 - 移动端 -->
+    <div class="standings-drawer" id="standings-drawer">
+        <div class="standings-drawer-header">
+            <div class="standings-drawer-title">小组积分榜</div>
+            <button class="standings-drawer-close" onclick="closeStandingsDrawer()">×</button>
+        </div>
+        <div id="standings-drawer-content"></div>
+    </div>
+
+    <script>
+        const flagBase64 = {
+            "墨西哥": "iVBORw0KGgoAAAANSUhEUgAAACMAAAAUCAIAAACIxBMbAAAA/ElEQVRIx2PgLwxiyHDHg/ynN/wnBO4nFZwTVMOPGEZtGrWJApt+/Pj88sbRdS3xLaFWZ7Yvp6FND29su7K2akNbfKmHdrK18q1Th2hi06e3Ny5c2LZnXnVrmntXtFVTkG5vmi/1bXrw8OL3+7fvXVhxYk1td5pHXWro9qUzF/c137t/lso2PXp0YsfhY3P2bL1zbM2ORZMrU/yn1OY/e3z39u1DVLbp6bMbt28eWHzqRNW27dlLZpYt6a1bt+nurUN375+hfjxdvrr37O1T8w9tXjkxfemuNQ8fnDp3cRut0t6rV7fPnN107fjBs2c3vn//bLSMGLVpSNgEAEQ/EpHAYWyBAAAAAElFTkSuQmCC",
+            "南非": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAA7klEQVRIx2NgqImEIN7mxBmn9vz79+/bwV1P/awf2WpQiBjgRkOQ87zWB+9f//3w7k19IaVGO3W7o5lOLecz/N4qMnWeAU99GNWdzxBmx/5iudCddbKO1HY+AxCICTCtquIFOn8KVZ3PAAehtoSd//PapXfddW8aiohBDMhAlJ9pZSUB5/8nGjBgghAb9ufLQM53wHA+aQgrADp/Bdj5k+caYjp/UBpNkwChVTQSk/jOnH+eW7YrPnMzMYjYLPPm7Tegah6ZHuIRURl947ZbigbTSDIXZDT+4okMxyKMdqK2YxFGU92xWIymlmPhCAB53qvKpwvL0gAAAABJRU5ErkJggg==",
+            "韩国": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAB0ElEQVRIx2P4TzPAgFX079+/xBuBSzEWo58/f25vb3/x4kVizAUqAyoGaiHKaH9//+7ubktLy56enp8/f+IyFCjV29sLURYeHk7Y6MWLF0dGRhoYGHR1dUVEROB3MlAl0Fyg4mXLlq1cuRKf0c+ePdPW1s7Ly6usrAQy3rx5AxH/tP/I3aiMy+pWQHQvLufTweMQcaCC/v5+oGKgFi0tLaB2nEa/fv161apVpqamwcHB69evhwi+nLbgnKAaGgIKQmTXrl0bGBgI1ALUCNROIKxv3rwJdAWE/XjnYUxzIQjoFYia3NzcGzduEJv44GBJdAWaiWeE1CEMYBCRk67hwM+t6iySuZ0KboLW9RJWNeka4cBwp8hoUdf2dI2wbWKGe0X1XA3SGezbIYjRvn2urh9FRvsULYWYxWTXBjcXgpoCy0k2Gjkad52+j2YiHB1Zu5+EaIQkPjMzM+TE17/6FKa5QEHkxAfUQiDxQbJMfn7+lClTkLPM3rMPgmrXSQROAiK/qjVAryBnGaBioBYCWQaS0aOiogoLCzs7O4nJ6MDSBqh4+fLlBDI6vHgCljsWFhbEFE9AZX19fUQVT/BC9dKlS8QUqkBlJBSqNKwKqAUANMnU13Rh6PAAAAAASUVORK5CYII=",
+            "捷克": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAYAAACaq43EAAAAoElEQVRIx2PwLZn3+PWHL//pDRgEXev+Kwd3/N1w8Ar9LYbhhOaV/+nlexSLQVg1pPM/PXyPYTG9fI/TYlr7Hq/FtPQ9URbTwvdEW0xt35NsMbV8T5bFio5l/6eqWP+/LiJFNibZ4mDT2P/HJZQospQki6nhS5ItppYvibaY2r4kymJa+BKvxbT0JU6Lae1LDIvp5UsUi90tkl/Ry5fIGACwRleWx3yf/AAAAABJRU5ErkJggg==",
+            "加拿大": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAIAAABwJOjsAAAA9UlEQVR42sWWMQqDQBBFre2tTRWQNFbWOUGCWIXcwsYjeBKPYCdYBG1sLKw9gweITp6kiJDEBHRdGWT+zMPPLrOshhizseCZ//IC474ndBgnCbG58f0u+z1BsqHx9SpB8ARIkFsZXy5TBqne+HYbByqOpwySIi0Fxl0nx6NEkex2EoaSplMGSZEWABjwqit23VfR83h/lGBrb7XvI38G2KrGTSOm+Y8xGPCqKy4Ksax5GABMwVS3rTjON5IWgLLjxMTa9jtGkZbKczwMcjiMo3s+j3N0OpEgKdLa6pKoa6kqHbdTWTJKOoyzTPJcz4qXbLW2X58H+LxlgoMbl4EAAAAASUVORK5CYII=",
+            "波黑": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAMAAADImI+JAAAAQlBMVEUXF5YbG5geHpkmJp0pJowxLpA1NaRBQalHR6xOTq9SUrFeXrZhYbh0ZGF0dMCdhkq1td7Hx+XPsC3d3fD30Rf///9HYlPNAAAAaklEQVR42oXPSQqAMBAF0TjPU6L3v6oBwUJc1N81PBoqPNv30Nbx/G0L3xVlNR9TExXmrdca8k+HYzf2PRL435DSkKVAigxSZJAigxQZpMggRQYpMkiRQoqAUgS0IqAVAa0IaEVAKVre8wbHrxPRixUnnQAAAABJRU5ErkJggg==",
+            "卡塔尔": "iVBORw0KGgoAAAANSUhEUgAAADMAAAAUCAIAAACvapLzAAAArElEQVRIx2P4TzT4/fPX1f0nVlT3VpsH5Sra0xox/CcFfHn38dT6XfOy6/NVHAeRy75//rJ94oIOryQ6BBjJYQYErx48Wds0edCF2ZrGSQVqLoM0zL59/DwYw2xdy9RKY//BGGZ///y5dfz88qqeQRdmR5ZunJFUXqTpNujC7MXtB7umL+0NysxTchh12VCPzcGbAwZvqTF4S9pBXTsN0hp98LaCBmnLkc6tbQA6Pf42FXBMYwAAAABJRU5ErkJggg==",
+            "瑞士": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAIAAAAC64paAAAAMklEQVQ4y2O4IcdKNmIYfJo/bVoFRyRr/o8Ehq1mYMD8JwIgh9+Q1zwS45maGWNwFwYAEAs+Hwj/gFMAAAAASUVORK5CYII=",
+            "巴西": "iVBORw0KGgoAAAANSUhEUgAAAB0AAAAUCAIAAAD+/qGQAAABe0lEQVQ4y2NgmGRPEzTA5vJMsUlZpgYkqWmuz0KdO/vYfxxmAJJANhXMlZxuuWKzCNBEZAQUAYqTaS7TZPuM5aqvDjC/38PanWkVbBVhLJ8JJIFsoAhQHCgLVEOaubqzTQ7v4AM67eZKQSftRA2xfGQEFAGKA2WBaoAqiTKXc4ptyxrZL4cYgdq+HmQMtQq31a/VlixEMxooDpQFqgGqBKoH6sJnrut83et7OODheHqFx+Jt+yct2jJn8861O45NmLUps2R6oHM3xOgDU+TgKoG6gHqxmCs6zWrBJjG0+JlRbGavXwcxRVO8wM28uSRn0bLNB8taFmhJF0wvMkFTDzQBaA5hc4E6gSZqSRSYqlYAGeZqlRA7yvMXr91xdFadM2FzsYYD0Keupk2mKuVAs3Ski4AWQIwGBnewa8+ZFe6EwwFPvAHNtdaqBhpnrV1jIF8KRLa6tQluSSTEG8F0pi1VaCBXEmCdS3I6o22+oGE+pm25Q9tychDVFwCRYEAA/9hJ4AAAAABJRU5ErkJggg==",
+            "摩洛哥": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAA/ElEQVRIx2N4ziBMI8QwajTZRh/hELjNJEQTo5u0uGfI8NLEaHdfthhbDuobfYdJSCmCWT2E+RlVjL7JJFSpwVWhD0Kphhy2HqzmHqwZRpwQkVpVrkeUuHq1GJ90JpOOP4uzD1u0MXuAJbu7A5tSNLNqIvN2AX5KA+Qkh6B5EKu+O8sZVsFVfHyqIcyuXmyXWQWpE9arBfkMvVisHVg1w5kV/JlPsQlSLRpLDLls7VllYpkM3Fks3Fk7lbmpZrRlMKtyPPNWAf6VEnySWUx+rmzUMfoCq6CzM9slWCCc5BR0cGR9yChEBaMvMws+RRW5zyR0k0lotOQbREYDAHdtNimGx99kAAAAAElFTkSuQmCC",
+            "海地": "iVBORw0KGgoAAAANSUhEUgAAACEAAAAUCAIAAACMMcMmAAAAqklEQVRIx2NgUJhPczRqx6gdA2iHW+zOgqaTQBSXuyylYiuQARShsh0L1tz+//9/TGYSv6JY+6QeIBsoQn07nj28t3bDmSf3dy5bfebN80ck2HFJwIQY9G7Z5sWLdhcWzP22vDIne9amzSeAIkTqJdaOl4tWNM/JSM1WaK03T06Vm7ym8e3i1VS2ozsrMb4qNSw7KrEqLTQ7EsiekJVMZTsoQaN2jNpBCwQAtl+AEQh7SesAAAAASUVORK5CYII=",
+            "苏格兰": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAMAAADImI+JAAAAjVBMVEUAJH0OMIQPMYUQMoVYcKpieK9iea99j71+kL1/kb6Akr6erM6frM6frc6grc+suNTAyd/PFCvaTF7bTV/bTl/bUGHbUWLcVGTcVWXgZXTmucPnipbni5bnjJfnusToj5nowMnpwMnw1tzzwsjzw8nzxsv0x8z14eb32Nz32d357vH57/H79fb8+Pn///8pdguvAAAA4ElEQVR42sXTyRKCMBBF0WZQAUENDogTggMo+v7/8yRpSRm0LHfe9VkknQ7FB+AaWtTmQjTBpTZrsJqJxZmWQtHI/gxtTzGAglxTEzLbMauHRI6iR3kA24DM5ifJHCKSdJ+IKVMNX1jEzKSjHsOe32Uu1x8XWbqugDvDcpNuL8Bt0n8CQjeGb5H4sT/Cny+jxzO5AZdtuikZ3oFqnWbFWI9H5UQ1cJqL2c5vBz66AsepSPYBD9xk3usThh3qDDXrLAXTWCxzSSU7L5i9r1nU0IOixGzFzIAmJcUG375CqOgDi8Q+w2/CRkgAAAAASUVORK5CYII=",
+            "美国": "iVBORw0KGgoAAAANSUhEUgAAACYAAAAUCAIAAABu7dhfAAAB+0lEQVR42sWWSS8DYRjHX7vYHewRRIilq9bFVAQNYokixBo73bRTqlVtUbGXiERiJ5QKRQ8+gIOTgzg4ODn5IPxrnCRO04zJ/zC/yeR9nt/7zExLQvlacfMiyVOKFAsRIl0ITyNpWQby6ucjxfrgQrX0GwvqHLHFhoM46iFCxDIkIF/VrNtLokw1Q1vxxYaEEmPT2G5KqVnev5lMmXGdQVmXM7Vs6l67+m7bYhkCg2gJrZxzx0gN+XVztSPbwNHZC2CW3Nao2WEQirjz5e3jk/VBwoVj+qXrMIF20OqCEwroFq9wsdt0nFlpjSrS00vXwFZ6Hw0dp8kfk2Us47PEwIxrt6F8jVCxgKWBE6s3aCKnegaFGQwXaHGnt9PyNmxnGZ8lveLBRIft57BEJWgFFqj6LKcZFdPoY3zlBtg+fghL/2wsekemNrxYF5YdE0dA8/pdUKEalijMIFxx4hK0PgkVLOOzNDnvsJzacQlLvDOTzlvgkM2FWaIS6gF7TCd4TzwNutc2mmV+LFEVlryG+U7jEYOwzK6y/7L0z8ZieIZlD1ZUOdyJ1CSk8bAAB6xn6eUWzJJBtJJbM+umep/LeliG8AWj4iI1jz8iFCkRnEikmr/QK/NHyU/OD4J5chyCp5bj/MfG4gvEcQi+sxznPzYWv5kch+CfAcf5Ap97Cqiq6b86AAAAAElFTkSuQmCC",
+            "巴拉圭": "iVBORw0KGgoAAAANSUhEUgAAACEAAAAUCAYAAAADU1RxAAAAq0lEQVRIx2M4J6j2f6Axw6gjRh0xKB1x1dT92EBjhv8UgOfPn/+/d/40mKYEkO2IexfO/b9bXfD/Tnfd/8f15UD+efo64t+/f//vTW74H9ru8X/x6vb/uw5u+n93UjNYnK6OuDuh/X840BFzNs79v3Ln3P93+jvo6whIdFz6f7+04f/x6nIwDeLTPU3AEubdc+cpT5jqYVuPDTRmYLBY8X/A8agjRh0xGB0BAFDehaslmHHQAAAAAElFTkSuQmCC",
+            "澳大利亚": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAMAAADImI+JAAAAz1BMVEUAAIsBAYsCAowDA4wEBI0HB44MDJAOAIMODpEPAIMQEJIREZMUFJQWFpUgIJohIZoiIpolJZwoKJ0pKZ5AAGhBAGhCAGdHR6tLS61OTq5TU7FbW7RgYLdjY7hpabtqWqxqartubr18AEd+AEZ/AEaBgcaMjMuYmNCoqNepqdiwACuxACu8gKTAepzBwePJyebKyufMvNjNzejW1uzc3O/h4PDh4fHtbnjz8/r3oqf7+/39/f7/AAD/UFD/UVH/UlL/wMD/wsL/w8P/5OT///89AqS0AAAA4UlEQVR42rXQa3PBQBTG8ceK+yWIKpUKddtUaRCluqXlfP/P1Mhmwixm9k1/786Z/8yZOfj+8W0DABeCI5AbvNZxi7Pe/QZpFGb6kwfcYTjr/cG33SDMvEwauMC6XRYPnHN3/nmkrRCr6RsPIZKdzbJxKG4AIrUaNEIFj3wIsSXavLvy9JnVMRGT73Ftn0g+C6xUYgg9fz2qIYchUwCpxSKFUPEpeR1Cpqew15OhrlYLeqpVqCwLOgrD8XhYgIYR0Qgamh6R11SWrFJhUJmeZ0KRXi7TUJXz+TIUiXY7gX/zB+lKJDlYs0pwAAAAAElFTkSuQmCC",
+            "土耳其": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAArElEQVRIx2N4zCVOI8QwavQAG/3Syefbpm1/nj0HIiADyKWO0R9qW/7//fvvx88PNc3P9a2eSqi+8gh6m5JDqdFABwLN/f/nzys3fxQpXqnnRrZPBGWfiCqSaTTQ+/////8ydxGm0qfSGk8l1YAKnspqvnIPJNloYOACjX6bkIGp9LmO+efJM0Fh9eXrcz1LGhj979+/r9/IMZqGAULDaKRh4qNtlhktnoae0QCFLqqTaGfd3gAAAABJRU5ErkJggg==",
+            "德国": "iVBORw0KGgoAAAANSUhEUgAAACEAAAAUCAIAAACMMcMmAAAAKklEQVRIx2NgGAWjgAbAh/aI4S7t0agdI9COzx00Rwz/z9Ecjdox8uwAACkGSkKIaGlAAAAAAElFTkSuQmCC",
+            "库拉索": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAM0lEQVRIx2NYJ6NBI8QwavSwMPpUVhGNEMN/moFRo4eH0bmtm2mEGBTdummERo0eFkYDAPSe0SzkjI/wAAAAAElFTkSuQmCC",
+            "科特迪瓦": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAKElEQVRIx2P8Xs+AB3A0/Mcjyzg/EZ/sqNGjRo8aPWr0qNGjRg9FowF1HU/tkxkE3gAAAABJRU5ErkJggg==",
+            "厄瓜多尔": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAIAAABwJOjsAAABVElEQVRIx2P4c1FsQBDDqMWjFqOj6nRBDydNDVWJ3FhxJ0s+QQEeFQWJBH9+Glr867zY0/2SXZWGkypFowNEitOi46Nc3a0Fm9KFm4qMgFK/L9DMxz31Ho1uwtmpota2XAlR3sXZ3st6BJ3teOs9xSa1+tAwqD+elKjy5jC2smqqy8pLMSxI1q8pS5DVFavyYv94QpyGFgNDe002R7S+X2Nr+dT5ix2rNkUW92hruAIFgVKkWcxgMZkkdKKR1UmlqLw5s6KpMCY1LiTGX98g9kQTK6nmkG5xC6uWbkVdYopVsJeli1llfKq0Q9XxFtpbvDKQrTtP1VJTxkBNyUBD2V5XdGU97+ogNtpaLGlTEqhqv86Wc54Nj6+dZLSv7FJ77tW2XM7qbjK2RTS0mMuiScy2FsQ2bpMVdZSW8GUw7QVyhWzqeSwaSLP4nKDagKBRi4e/xQA67Dl4S3nBogAAAABJRU5ErkJggg==",
+            "荷兰": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAM0lEQVRIx2NYJ6NBI8QwavSwMPpUVhGNEMN/moFRo4eH0bmtm2mEGBTdummERo0eFkYDAPSe0SzkjI/wAAAAAElFTkSuQmCC",
+            "日本": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUBAMAAABohZD3AAAAGFBMVEW+ACbEGTvOQFzRTGflmqn45en//v7///+0cFItAAAAQ0lEQVQY02MoRwUMZPHLnAVN0pH4QQwMDKoIfpkCkM+UDueXMICAO5xfDOabw/mFYL44Tj66enTz0O1Ddw+Ge8n3PwAZ23GxZKWojwAAAABJRU5ErkJggg==",
+            "瑞典": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAUAQMAAADWX60MAAAABlBMVEULUIn/wQALm62UAAAAFklEQVQI12NgsGEAAsLEfyBAJ4jUCwDa0ROx9tu+uQAAAABJRU5ErkJggg==",
+            "突尼斯": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAs0lEQVRIx2N4ziBMI8QwavTgMvqNlef39Vv/Pn0OREAGkEsdoz9VNP3//fvb7EXvI1KACMgAcoGClBoNdCDQoHde4c9ZJT4k5v46efbX6fNf+qcDBQm6nYDRQO8DnQlkAM39////p5K6/3///r519+fBo0ApiowGBi4wEIAMoHu/r9n0glv2Bbvkj/Vb/9y9D5SiotGbXwKN5pCijtFYA+QPVQKEhtFIw8RH2ywzWjwNAaMBO1WwAnOphK4AAAAASUVORK5CYII=",
+            "比利时": "iVBORw0KGgoAAAANSUhEUgAAABcAAAAUCAYAAABmvqYOAAAAM0lEQVRIx2NgYGD4jwsXJjMc+3+P4T8u/FGJ4dg7oDpcmGHU8FHDRw0fNXzU8FHDh6/hAHWQboquC5WwAAAAAElFTkSuQmCC",
+            "埃及": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAYAAACaq43EAAAAx0lEQVR42u3NwQoBURTG8XkFD8HIAnkNomw8AFlIY2EpSsnCSsqjeIUxUlbDCjPMqMlOUdSc+7nXG8ytazZz6l+nU6eftktlEEcJnMDqYH8wNWW6jcaWP5ysZf81SA4FC9BjBdmJDj83CE81kNsG8zogpwG8tuphui9Bdg7savyifVHc/gHPwewsR7tgXg/skBe3P8DBDOxYBfP7HDb4Xhc39TA+F4ROE3Su8Mpgbgt4O9FhXddNmUqFtCWS/df4II4SOIGV9QXCqUv7jzVOCgAAAABJRU5ErkJggg==",
+            "伊朗": "iVBORw0KGgoAAAANSUhEUgAAACMAAAAUCAIAAACIxBMbAAABwElEQVR42u1Uu04cQRCcnsfOPu4OicQhws6dOQSd5BD5V/gcRMYPIDJ+gA8gvMAJARG64Oy9PXbn1eNanDi8DUAOrqVtlXq6umoeWvpysxQfEhLfQen/V9LfPn3VUrnkNakMZZJDdFYXOeeUk1UFCfrt2iO7CBwjp0rbLDIAZ1ZSRY6KFAYRkYuuNhWWhuTmpok57UJ/VMw4Z1T0j8/fMR0TW9+Vyhqp2/AXqCH6UlufAr05AFNLLYlCipUpt25nlCrkSKx0CSLm1sZ6jjmzliZxAgtcFqxJizwl2Lm4Xv+6vkYGnsSdcE95GNaXl+nlpbu7QwZG5V1eRHd7a05O5PGxrGtkYFTeRUnO51SW7vGR6hoZGJX96YQT3Pf0vN/d3/cPD+HpyZyeVufnzcUFFcXepz8pUhpWq+fl0q1WwJOotLm6ImwL1vpeSIkz4a4bnSqVncOVYCvsvZrN+PWVtMYSDwPqY5uUwtrc9wBk7VhpmhyCCEGiv+8hoDABDwfE57MzVGEQfQAQ481GNg200UHGjPuOUaQ0yhMJ5pGmFG+3sIVVALlYoJLadrw579EPo7CFZmDYQqafhz/sQenf+APOVbHJ5ohMXwAAAABJRU5ErkJggg==",
+            "新西兰": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAMAAADImI+JAAAAt1BMVEUAJH0BJX4DJ38EJ38IK4EKLYINL4QOMIQXOIkZOYoePowkPootSpMvSZExSpI3SY9KWJhQXpxUYp5jbaRmcadncKaEbpqHeqWLkruLk7yMk7ymfZ2otNOptdOueZi8eZO/hJ3AepPKd43KzeDPFCvTeYvWfI3WfY7X2ujYT2HdWGjdWmreW2vw0dfzxsvzxszzx8z0x8z0ys/0y9D03eH03eL03uP13uL67/H77O777e779PX++/wlKG3jAAAA00lEQVR42t2QVw+CQBCET8+CihVRymFjKdJUUKr//3d5iIgmPJD45rzMZuZLNrvICW4iRggRAEINLw3LQ3XiNMe/SrgAMa9bXiiiWrU5zfYjSQFQKHYJhXbV9fvVTAhRVPec3gHiU5KZCg3KjtlsmDcINXqXsoyagd3u92ozS04xwD09u+prdaXpqDxGCC+WzufHSJFva9zrmHlhvcO+8xzE0KNY+R7p6jsaR+PW+rgoyMm4cM8ylp8PF2+Bk+ez1RD9lwaDZhy73bLNyN3u99W/6wE8ehsVMZvregAAAABJRU5ErkJggg==",
+            "西班牙": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAA5klEQVRIx2M4xi1HI8QwajT9jP5/hFYIp8Tn3QyTitkmFLEBGdQ0+vhMFn9jrigLtnAz9iATLiCXOkZn+zGHuzKH2bDoqzCbaTMHW7Nk+DPlBTJRweiZdZLVqWLJqlyJapzJIaGxPr7t+bJtORJUMHpyvEKevaSbtpCDqqibseW+Wavq/OUbA6WoYPTUFJU0J6lYTT5HDdkYR+WJ2Tx1Yar1QfJUMHpeo3p9lmKKBUeaJcf+Kez7+tln1Wl05itRweikCOnoQOnuBKl0f736RKMdzXKxoTIxobJUS9dUyDKjxdNwMBoAc/z3YAcWdMQAAAAASUVORK5CYII=",
+            "佛得角": "iVBORw0KGgoAAAANSUhEUgAAACIAAAAUCAIAAABnBnglAAAA80lEQVRIx2NgsJhMDzRqzag1RCgScemkoTVirh1Aktly4rqFtnZxJXARalrDaDlp4Sxnn7Q8IJvXoZfHvpfVesKO5RaGYVVU9g2nbT8QoYlwoIoQi/5jA/8+bPn3cTtWqf9/Pvx70fv/z7v/pACGd2u3YKKP2/o+bp2IVerdus1f9+YBSeyyOBDDOUE1OiDsvvm0vfPT9i6sUu/Xr/qyu+T9hpWk+QZ73Hza8+/zARzh/Pfvs6b///6QFjd4koegUxdBESrkm/kzXVyTCuGlADDfbF5irRtSQ+V8I+TcLeDYjVwKiLp0ArMqrco0SCkwBEpoAJGVI0ljzEUDAAAAAElFTkSuQmCC",
+            "沙特阿拉伯": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAABTUlEQVRIx2NgmGpAKzRq9AAbzT7DLGRHSfCOYrdNmcarIvlmWwMZJUf78g53em3JCd1RCmR4bM7KP9zlvSXXbHUMCUYbrAyfdGl5+9l5zhvTVJf4mayOitxVMfvqOuUlPlkH24Ds3EMduitCe84vsluf5LM1jwSjWaebAA313ZrfdHqW39Z8o1WRrpsygM4vPNITvbvKfXNWzqEO+UWemQdbI3aVAx1OgtEcM8yAxgENBWqWmO8M1Fx6rH/34xP9F5ZYr0sAchP21qks8Q3YVgg02mJNLGkBkryvoffCoqDtxVUnJgNNBAZuzcmpwAARnecIDHdgmADNBdphvz5ZaoEraSmEcaohMFiAJBDxzrKGeAUSVszTjCBqgAwmGHuEZxlIEJFvtPh8Z2D6rT4xBRiTZccmAFMekAtMM6n7m4AirWfmAHPNaPE03I0GAH92EMoomvZZAAAAAElFTkSuQmCC",
+            "乌拉圭": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAABWklEQVRIx2P4TzPAAGd9//7906cPd+9c+fPnz9u3r6lm9NMnD758+bxifvHC6dmLZ2R9//7t/t0bEKmAssPmybvJQCCjf/z48fPnj646nyV9unPbVTfMdprc7v/61ZNv374BZeUDNjNYrCAHATW/f/dmwdS0zfN9FrYJ7ZkruLJHcEmP+tJZWa9fPQPKzt18r3/FTTIQyGhg+ALDYX6H8v6Fgje3iBxdJDS7RXbBlNTLF45RIawP7Zq0pE9rwyShjZP4d88R3DLPae6E2M+fPgClNh1+unzXQzIQyOjXr1/eunFuYqvvulluc1pkVk5Umd3j8/XLp5cvnlEa1kAATA/v372YPzl+3qTk3Rubb984d+v6OYiUddoeoOlkIES6BqaTx4/uAcMXmK6BaZGaWYb6uZE8zxIVIGRGETGIvIRFbOKjVViTl4mJyug0DGvyCkxiC1Wa1zJUBwDMsfZR/91q9wAAAABJRU5ErkJggg==",
+            "法国": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAJ0lEQVRIx2NgUJiPB/3HC75oOeJBDKNGjxo9avSo0aNGjxo9FI0GAO/d/UarnEBsAAAAAElFTkSuQmCC",
+            "塞内加尔": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAbklEQVRIx2NgaLXHg/6+d8KDHksr40EMo0aPMKN/vgUhmhi945IjEFHT6D/vnb6+AaHk9Q5ABGH/oZbRXfsdWduhIkAGkPuHigEy+5gDRATIoHJYZ210jF7tAERABpWN3nfFEY0xmmVGjR68RgMA2fgdUtZT3o0AAAAASUVORK5CYII=",
+            "伊拉克": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAYAAACaq43EAAAAyUlEQVRIx2M4J6j2fyAww6jFoxbTzOI/nz7fGQjM8H+AAMkWL7qzF6v4pXf3/x98fpk2Fp9+fev/kZdX///+++f/9Otb4eIg/tTrm/8nHu77339lPfUsBhl86vXN//57Gv9Purbxvx+Qzjw2BS6//N6B/xH7O8C498o66lkcdaALaGj7//Sjk/+nHZ0EtqDh/JL/O5+cBcvnHJ8GFgPRIDUPv7yi3OIPP7/8P/Liyv/Pv75RN3GFhoYeGAjMAAT/BwiPWjxqMW0wAE9scZE0GvmtAAAAAElFTkSuQmCC",
+            "挪威": "iVBORw0KGgoAAAANSUhEUgAAABwAAAAUBAMAAAABscEDKAAAAJFBMVEUAKGhlfaSHmritus+/ydnn6/HvKy31e3z3lZb6vb77xMX94uKXexcdAAAAMUlEQVQY02NIS0tLD2BalgYBDLTjdnR0dAYw7eiAAAYXIDBgdIECBvwATTGaUfTyAgDtrF+DpuEjUQAAAABJRU5ErkJggg==",
+            "阿根廷": "iVBORw0KGgoAAAANSUhEUgAAAB8AAAAUCAIAAAD6C3GtAAAAUklEQVRIx2MoXXWbdohh1PThaPrS489phxj+0xKQZvqPj69pZfq7iys+b/MEkrQy/es2d1qZDgTHpubSKmR+fft6/+hG0kynbYocLQlGTScRAQC2EpT0HdBODQAAAABJRU5ErkJggg==",
+            "阿尔及利亚": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAArElEQVRIx2NgaLMgHv0nBTCMGj24jHZM1Fyrwn+Lm+UdH98nd/dfe/ZQx+gCN9m3DAyvGRkqnaR/nznz59Klnxs2/Jg3j1KjrVO0gOY+ZWVySNKEB8jfN2/+ffr07/t3ioxepSYANHqxlhCE+2vz5r8fPnz29aVCgNzkYQUaHRGiDOH+mD37LTPzWxaW7xMm/H3/nlZG/6PQaBoGCA2jkYaJj7ZZZrR4GgJGAwCInkae3DZMUwAAAABJRU5ErkJggg==",
+            "奥地利": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAALElEQVRIx2O8IcfKQBvAOGr0sDD6aU40rYz+////qNGjRg9M4hvN6KNG4wUAcq4hH8Fy584AAAAASUVORK5CYII=",
+            "约旦": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAIAAABwJOjsAAAArUlEQVRIx2OYzStrwsLFQH9wTlANiAbAeojFA2A9ssV0tR7TYjpZj8timluP32II2qhsVObmHUFVQJTFEHTLJ+bz4ZP/qQSwWHxJ2YwO1qNb/GLi7G9Xb15UMqW171EsPi+m9Wbhyq9nL17Rd6SrxUB0QUofiAYgqAcycWGixRp6XuF2cnluVESEChBtHZMEc4YqW+qjAbASl8U0txLTYjpZiWwxXa2EoAGwEowAhDQyfjzceQkAAAAASUVORK5CYII=",
+            "葡萄牙": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAABUklEQVRIx2NgSDImiO6oyJOBGEaNJtnoBKMbytQ22iBbKSqbPzOPK9GHpc6Pc6+9GHWM9kkXzg02rE3ybEywnRhpsyTUrdLfaE4QL6VGV1ZxdNczx9lzLTZWKrMRKrURnmcmH23DVZnO0hXGSZHRKekcrTUsBy1Nrq1cse/kPSC6ungRkLtFT2xLAQ/5RjPGG2ZnsHkFccU7cU6rq9xy6Nbmg7cmVxUmOPKUuXHWpLBeo8TojBRW11De+Ta6a7qnbjl4c/PBG6s6Ji601S2y4qpJY7lBSYBEZ/PLJaj0hdlVOavsOnB1+4ErjR6a8xPtp8dyTozmoiisA1L5S3JZkxOUip2FL5roXzA1LHQRbsmUn9vLMiWek9LE55khFp0nYJUu35FrPyfNbpGbSH8cx6QQ7ltUyTI66YrROQJZ+ZydaexTYrm2WYsOhYw+WqhS12gA97s2NoQLmmcAAAAASUVORK5CYII=",
+            "刚果(金)": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAMAAACtdX32AAAAvVBMVEUAo90Bo9wCo9sEpNoHpNgJpdYQptAWqMsZqMkeqcUlq8AurLkxrbYyrbU1rrM3rrE+sKxCsahOs55StJtUtJpjt45luI1suYZyu4Jzu4GBvnaEvnSMwG2UwmelxVqtx1O1yE23yUvBy0PDy0LFy0DOECHOESHPEyHPFyHRHSDRzjbSJCDSyzXULiDWOB/ZRR/cUh7dyizeXx3hbB3kehzlxiXm0ibnhxzplBvrwB/soRrtuBzurhv21hn31hgJP/XsAAAAwUlEQVR42nWPWRuBQBhGbZEISZJElmmxtKi0mv//s+TL9mTmXH3znps5DTrcunDhmDX/JavlnoHg3I3qsqumVxOhUk/kxX0jz5kfyShRYCEEurPCGB8HX9mW/NAG6WTP9x7j8Uc2xXN8AnlJDkI59G7Sdvm2wiG5gDzFZxF+POw3WtNK8nrmgLRDX2oTQkFaQaQwxNAS85qqXUooMrxcY2EihbrFmoOJHKrz1UYPBSihdeihADW04hNK5hVKA0KpPABiViKsKtUyzgAAAABJRU5ErkJggg==",
+            "乌兹别克斯坦": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAYAAAD/Rn+7AAAA90lEQVRIx2NgmLn1PzoWXbj7PzZxltnbsdI0xcgcqcV7/+99+ub/zsev/ztsOvFfZsleFMXZR67+Z5q17X/24SsQPpSmmwNbz935//7nr/9cc3egKOKYAwkpTqg4jIaJ082Bq+4++3/l3WcMRemHLv9nnb3tfxYwxBjBIQkNwSN0DkGnzSf+g0DsvgvgqFRZvh9MiwDTJMhhYosgaVN80R68aZVmDgRhtRUH/teevvnfZP3R/6G7z/3nnbcT7GBmoEMT9l8Eq0GnaYoXlbZtH8yY4f8gB6MOHHXgqAMJOTCv1W3bYMYMclut/g9mPOrAUQeOOpAABgA/MJCEVjOmSAAAAABJRU5ErkJggg==",
+            "哥伦比亚": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAKklEQVRIx2P8c1GMgTaAcdToUaNHjSbJaAaLyaNGD32jzwmqjRo95I0GANSPHAM4SOkcAAAAAElFTkSuQmCC",
+            "英格兰": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAMAAADImI+JAAAAjVBMVEUAJH0OMIQPMYUQMoVYcKpieK9iea99j71+kL1/kb6Akr6erM6frM6frc6grc+suNTAyd/PFCvaTF7bTV/bTl/bUGHbUWLcVGTcVWXgZXTmucPnipbni5bnjJfnusToj5nowMnpwMnw1tzzwsjzw8nzxsv0x8z14eb32Nz32d357vH57/H79fb8+Pn///8pdguvAAAA4ElEQVR42sXTyRKCMBBF0WZQAUENDogTggMo+v7/8yRpSRm0LHfe9VkknQ7FB+AaWtTmQjTBpTZrsJqJxZmWQtHI/gxtTzGAglxTEzLbMauHRI6iR3kA24DM5ifJHCKSdJ+IKVMNX1jEzKSjHsOe32Uu1x8XWbqugDvDcpNuL8Bt0n8CQjeGb5H4sT/Cny+jxzO5AZdtuikZ3oFqnWbFWI9H5UQ1cJqL2c5vBz66AsepSPYBD9xk3usThh3qDDXrLAXTWCxzSSU7L5i9r1nU0IOixGzFzIAmJcUG375CqOgDi8Q+w2/CRkgAAAAASUVORK5CYII=",
+            "克罗地亚": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAUCAYAAAD/Rn+7AAABzElEQVRIx2O4Jir+fzBjhhHhwOvikmD6ioLy/6vS8hBxMcmBd+Cq2Nz/8zKq/zc55v/vNYn9H9wz6X9gz4T/Ac7N/5Nd6/7PKWj+vz4+Z+AcmLh69f+2g7H/+5W8/7cKO/5PDLf6H5Zi9z88RP5/Vmz0/2knC/9nb5wzcA7s7pj/v/jcrf9FjoX/8xXD//vHxP/3ryn7HxFg+78/KfV/upbu/80N3ZQ58K6d/Wly8U1P30urkgu/XUxI//Ciqvr9HXv7x3dtbB+/qK55DxT7uDaz7PvVoPCrZNthY3eK4T+F4Jau/v/HcQlg9oOAwP/3PbzAbJAYSI5C8INiB75buOj/657e/0/S0v+/mTzl/5up08BskNj7ZcsH3oE/79///2n7dnB6+Xr02P9vZ8+C2SCx30+fDbwDB30Uv6ip/f+ysQkcYk+zc/4/zcgCs1/UN/wHZpaBd+CX/fv/fzlwACOKP+/cBRan2IHyuk37KMFZPs0Xn/VP+gNy0IuqGnCIgtjP+ib9zfFruUSJ2XK6TXsZmISK/lOKvYzL/t9Ysfn/zeiE/5diUv+fX7Nnv4d59X9qmE0VB8Iwq1DBf3YgpqaZVHUgLfCoA4e9AwHlPIoPJw983QAAAABJRU5ErkJggg==",
+            "加纳": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAMAAACtdX32AAAAPFBMVEVwmC3VLiRtkyzRLSNrkSsAAAAAaz8KCAEMCgE2LQVJPQZWRwhpVwlsWQm5mRDOESbTrxLlvhTsxBX80RYJx7CiAAAABXRSTlPGxsfHyHL8Id4AAABMSURBVHjazY05EsAgDAMdbsxN/v/XtBEzds128o5kGio36wewFjO9QO+YD12rrFfJKeWypPZm73nL4y3GpvzmORn1H+OInIFTULlYf84YG42Ue8POAAAAAElFTkSuQmCC",
+            "巴拿马": "iVBORw0KGgoAAAANSUhEUgAAAB4AAAAUCAIAAAAVyRqTAAAAi0lEQVRIx2P4Twq4JGBCPGKgt9GP3v2kldGuE65S3+hFJ14pVJ1lyjgOJIFsKrs6eMZNhvRjQJL6AZK25O6tl9/TltwZailk0BsNjDHiEUnuGNxG/3ryglZG3wvMpr7R75Zvva7nd1nQFEi+W7GVyq5+GFcGTAxAkvoB8iS/9cedR08KWodaChkAowGFELY6kJ6PMAAAAABJRU5ErkJggg=="
+        };
+
+        const groups = {
+            'A': ['墨西哥', '南非', '韩国', '捷克'],
+            'B': ['加拿大', '波黑', '卡塔尔', '瑞士'],
+            'C': ['巴西', '摩洛哥', '海地', '苏格兰'],
+            'D': ['美国', '巴拉圭', '澳大利亚', '土耳其'],
+            'E': ['德国', '库拉索', '科特迪瓦', '厄瓜多尔'],
+            'F': ['荷兰', '日本', '瑞典', '突尼斯'],
+            'G': ['比利时', '埃及', '伊朗', '新西兰'],
+            'H': ['西班牙', '佛得角', '沙特阿拉伯', '乌拉圭'],
+            'I': ['法国', '塞内加尔', '伊拉克', '挪威'],
+            'J': ['阿根廷', '阿尔及利亚', '奥地利', '约旦'],
+            'K': ['葡萄牙', '刚果(金)', '乌兹别克斯坦', '哥伦比亚'],
+            'L': ['英格兰', '克罗地亚', '加纳', '巴拿马']
+        };
+
+        const matches = [
+            ['06120300', '小组赛', 'A', '6月12日', '03:00', '墨西哥城球场', '墨西哥', '南非'],
+            ['06121000', '小组赛', 'A', '6月12日', '10:00', '瓜达拉哈拉球场', '韩国', '捷克'],
+            ['06130300', '小组赛', 'B', '6月13日', '03:00', '多伦多体育场', '加拿大', '波黑'],
+            ['06130900', '小组赛', 'D', '6月13日', '09:00', '洛杉矶体育场', '美国', '巴拉圭'],
+            ['06140300', '小组赛', 'B', '6月14日', '03:00', '旧金山湾区体育场', '卡塔尔', '瑞士'],
+            ['06140600', '小组赛', 'C', '6月14日', '06:00', '纽约新泽西体育场', '巴西', '摩洛哥'],
+            ['06140900', '小组赛', 'C', '6月14日', '09:00', '波士顿体育场', '海地', '苏格兰'],
+            ['06141200', '小组赛', 'D', '6月14日', '12:00', '温哥华体育场', '澳大利亚', '土耳其'],
+            ['06150100', '小组赛', 'E', '6月15日', '01:00', '休斯敦体育场', '德国', '库拉索'],
+            ['06150400', '小组赛', 'F', '6月15日', '04:00', '达拉斯体育场', '荷兰', '日本'],
+            ['06150700', '小组赛', 'E', '6月15日', '07:00', '费城体育场', '科特迪瓦', '厄瓜多尔'],
+            ['06151000', '小组赛', 'F', '6月15日', '10:00', '蒙特雷球场', '瑞典', '突尼斯'],
+            ['06160000', '小组赛', 'H', '6月16日', '00:00', '亚特兰大体育场', '西班牙', '佛得角'],
+            ['06160300', '小组赛', 'G', '6月16日', '03:00', '西雅图体育场', '比利时', '埃及'],
+            ['06160300', '小组赛', 'I', '6月16日', '03:00', '纽约新泽西体育场', '法国', '塞内加尔'],
+            ['06160600', '小组赛', 'H', '6月16日', '06:00', '迈阿密体育场', '沙特阿拉伯', '乌拉圭'],
+            ['06160600', '小组赛', 'I', '6月16日', '06:00', '波士顿体育场', '伊拉克', '挪威'],
+            ['06160900', '小组赛', 'G', '6月16日', '09:00', '洛杉矶体育场', '伊朗', '新西兰'],
+            ['06170900', '小组赛', 'J', '6月17日', '09:00', '堪萨斯城体育场', '阿根廷', '阿尔及利亚'],
+            ['06171200', '小组赛', 'J', '6月17日', '12:00', '旧金山湾区体育场', '奥地利', '约旦'],
+            ['06180100', '小组赛', 'K', '6月18日', '01:00', '休斯敦体育场', '葡萄牙', '刚果(金)'],
+            ['06180400', '小组赛', 'L', '6月18日', '04:00', '达拉斯体育场', '英格兰', '克罗地亚'],
+            ['06180700', '小组赛', 'L', '6月18日', '07:00', '多伦多体育场', '加纳', '巴拿马'],
+            ['06181000', '小组赛', 'K', '6月18日', '10:00', '墨西哥城球场', '乌兹别克斯坦', '哥伦比亚'],
+            ['06190000', '小组赛', 'A', '6月19日', '00:00', '亚特兰大体育场', '捷克', '南非'],
+            ['06190300', '小组赛', 'B', '6月19日', '03:00', '洛杉矶体育场', '瑞士', '波黑'],
+            ['06190600', '小组赛', 'B', '6月19日', '06:00', '温哥华体育场', '加拿大', '卡塔尔'],
+            ['06190900', '小组赛', 'A', '6月19日', '09:00', '瓜达拉哈拉球场', '墨西哥', '韩国'],
+            ['06200300', '小组赛', 'D', '6月20日', '03:00', '西雅图体育场', '美国', '澳大利亚'],
+            ['06200600', '小组赛', 'C', '6月20日', '06:00', '波士顿体育场', '苏格兰', '摩洛哥'],
+            ['06200900', '小组赛', 'C', '6月20日', '09:00', '费城体育场', '巴西', '海地'],
+            ['06201200', '小组赛', 'D', '6月20日', '12:00', '旧金山湾区体育场', '土耳其', '巴拉圭'],
+            ['06210100', '小组赛', 'F', '6月21日', '01:00', '休斯敦体育场', '荷兰', '瑞典'],
+            ['06210400', '小组赛', 'E', '6月21日', '04:00', '多伦多体育场', '德国', '科特迪瓦'],
+            ['06210800', '小组赛', 'E', '6月21日', '08:00', '堪萨斯城体育场', '厄瓜多尔', '库拉索'],
+            ['06220300', '小组赛', 'G', '6月22日', '03:00', '洛杉矶体育场', '比利时', '伊朗'],
+            ['06220000', '小组赛', 'H', '6月22日', '00:00', '亚特兰大体育场', '西班牙', '沙特阿拉伯'],
+            ['06220600', '小组赛', 'H', '6月22日', '06:00', '迈阿密体育场', '乌拉圭', '佛得角'],
+            ['06220900', '小组赛', 'G', '6月22日', '09:00', '温哥华体育场', '新西兰', '埃及'],
+            ['06230500', '小组赛', 'I', '6月23日', '05:00', '费城体育场', '法国', '伊拉克'],
+            ['06230800', '小组赛', 'I', '6月23日', '08:00', '纽约新泽西体育场', '挪威', '塞内加尔'],
+            ['06230100', '小组赛', 'J', '6月23日', '01:00', '达拉斯体育场', '阿根廷', '奥地利'],
+            ['06231100', '小组赛', 'J', '6月23日', '11:00', '旧金山湾区体育场', '约旦', '阿尔及利亚'],
+            ['06240100', '小组赛', 'K', '6月24日', '01:00', '休斯敦体育场', '葡萄牙', '乌兹别克斯坦'],
+            ['06240400', '小组赛', 'L', '6月24日', '04:00', '波士顿体育场', '英格兰', '加纳'],
+            ['06240700', '小组赛', 'L', '6月24日', '07:00', '多伦多体育场', '巴拿马', '克罗地亚'],
+            ['06241000', '小组赛', 'K', '6月24日', '10:00', '瓜达拉哈拉球场', '哥伦比亚', '刚果(金)'],
+            ['06250300', '小组赛', 'B', '6月25日', '03:00', '温哥华体育场', '瑞士', '加拿大'],
+            ['06250300', '小组赛', 'B', '6月25日', '03:00', '西雅图体育场', '波黑', '卡塔尔'],
+            ['06250600', '小组赛', 'C', '6月25日', '06:00', '迈阿密体育场', '苏格兰', '巴西'],
+            ['06250600', '小组赛', 'C', '6月25日', '06:00', '亚特兰大体育场', '摩洛哥', '海地'],
+            ['06250900', '小组赛', 'A', '6月25日', '09:00', '墨西哥城球场', '捷克', '墨西哥'],
+            ['06250900', '小组赛', 'A', '6月25日', '09:00', '蒙特雷球场', '南非', '韩国'],
+            ['06260400', '小组赛', 'E', '6月26日', '04:00', '纽约新泽西体育场', '厄瓜多尔', '德国'],
+            ['06260400', '小组赛', 'E', '6月26日', '04:00', '费城体育场', '库拉索', '科特迪瓦'],
+            ['06260700', '小组赛', 'F', '6月26日', '07:00', '达拉斯体育场', '日本', '瑞典'],
+            ['06260700', '小组赛', 'F', '6月26日', '07:00', '堪萨斯城体育场', '突尼斯', '荷兰'],
+            ['06261000', '小组赛', 'D', '6月26日', '10:00', '洛杉矶体育场', '土耳其', '美国'],
+            ['06261000', '小组赛', 'D', '6月26日', '10:00', '旧金山湾区体育场', '巴拉圭', '澳大利亚'],
+            ['06270300', '小组赛', 'I', '6月27日', '03:00', '波士顿体育场', '挪威', '法国'],
+            ['06270300', '小组赛', 'I', '6月27日', '03:00', '多伦多体育场', '塞内加尔', '伊拉克'],
+            ['06270800', '小组赛', 'H', '6月27日', '08:00', '休斯敦体育场', '佛得角', '沙特阿拉伯'],
+            ['06270800', '小组赛', 'H', '6月27日', '08:00', '瓜达拉哈拉球场', '乌拉圭', '西班牙'],
+            ['06271100', '小组赛', 'G', '6月27日', '11:00', '西雅图体育场', '埃及', '伊朗'],
+            ['06271100', '小组赛', 'G', '6月27日', '11:00', '温哥华体育场', '新西兰', '比利时'],
+            ['06281000', '小组赛', 'J', '6月28日', '10:00', '堪萨斯城体育场', '阿尔及利亚', '奥地利'],
+            ['06281000', '小组赛', 'J', '6月28日', '10:00', '达拉斯体育场', '约旦', '阿根廷'],
+            ['06280730', '小组赛', 'K', '6月28日', '07:30', '迈阿密体育场', '哥伦比亚', '葡萄牙'],
+            ['06280730', '小组赛', 'K', '6月28日', '07:30', '亚特兰大体育场', '刚果(金)', '乌兹别克斯坦'],
+            ['06280500', '小组赛', 'L', '6月28日', '05:00', '纽约新泽西体育场', '巴拿马', '英格兰'],
+            ['06280500', '小组赛', 'L', '6月28日', '05:00', '费城体育场', '克罗地亚', '加纳'],
+            ['06290300', '1/16决赛', '', '6月29日', '03:00', '洛杉矶体育场', 'A2', 'B2'],
+            ['06300100', '1/16决赛', '', '6月30日', '01:00', '休斯敦体育场', 'C1', 'F2'],
+            ['06300430', '1/16决赛', '', '6月30日', '04:30', '波士顿体育场', 'E1', 'A/B/C/D/F3'],
+            ['06300900', '1/16决赛', '', '6月30日', '09:00', '蒙特雷球场', 'F1', 'C2'],
+            ['07010100', '1/16决赛', '', '7月1日', '01:00', '达拉斯体育场', 'E2', 'I2'],
+            ['07010500', '1/16决赛', '', '7月1日', '05:00', '纽约新泽西体育场', 'I1', 'C/D/F/G/H3'],
+            ['07010900', '1/16决赛', '', '7月1日', '09:00', '墨西哥城球场', 'A1', 'C/E/F/H/I3'],
+            ['07020000', '1/16决赛', '', '7月2日', '00:00', '亚特兰大体育场', 'L1', 'E/H/I/J/K3'],
+            ['07020400', '1/16决赛', '', '7月2日', '04:00', '西雅图体育场', 'G1', 'A/E/H/I/J3'],
+            ['07020800', '1/16决赛', '', '7月2日', '08:00', '旧金山湾区体育场', 'D1', 'B/E/F/I/J3'],
+            ['07030300', '1/16决赛', '', '7月3日', '03:00', '洛杉矶体育场', 'H1', 'J2'],
+            ['07030700', '1/16决赛', '', '7月3日', '07:00', '多伦多体育场', 'K2', 'L2'],
+            ['07031100', '1/16决赛', '', '7月3日', '11:00', '温哥华体育场', 'B1', 'E/F/G/I/J3'],
+            ['07040200', '1/16决赛', '', '7月4日', '02:00', '达拉斯体育场', 'D2', 'G2'],
+            ['07040600', '1/16决赛', '', '7月4日', '06:00', '迈阿密体育场', 'J1', 'H2'],
+            ['07040930', '1/16决赛', '', '7月4日', '09:30', '堪萨斯城体育场', 'K1', 'D/E/I/J/L3'],
+            ['07050100', '1/8决赛', '', '7月5日', '01:00', '休斯敦体育场', '73胜者', '75胜者'],
+            ['07050500', '1/8决赛', '', '7月5日', '05:00', '费城体育场', '74胜者', '77胜者'],
+            ['07060400', '1/8决赛', '', '7月6日', '04:00', '纽约新泽西体育场', '76胜者', '78胜者'],
+            ['07060800', '1/8决赛', '', '7月6日', '08:00', '墨西哥城球场', '79胜者', '80胜者'],
+            ['07070300', '1/8决赛', '', '7月7日', '03:00', '达拉斯体育场', '83胜者', '84胜者'],
+            ['07070800', '1/8决赛', '', '7月7日', '08:00', '西雅图体育场', '81胜者', '82胜者'],
+            ['07080000', '1/8决赛', '', '7月8日', '00:00', '亚特兰大体育场', '86胜者', '88胜者'],
+            ['07080400', '1/8决赛', '', '7月8日', '04:00', '温哥华体育场', '85胜者', '87胜者'],
+            ['07100400', '1/4决赛', '', '7月10日', '04:00', '波士顿体育场', '89胜者', '90胜者'],
+            ['07110300', '1/4决赛', '', '7月11日', '03:00', '洛杉矶体育场', '93胜者', '94胜者'],
+            ['07120500', '1/4决赛', '', '7月12日', '05:00', '迈阿密体育场', '91胜者', '92胜者'],
+            ['07120900', '1/4决赛', '', '7月12日', '09:00', '堪萨斯城体育场', '95胜者', '96胜者'],
+            ['07150300', '半决赛', '', '7月15日', '03:00', '达拉斯体育场', '97胜者', '98胜者'],
+            ['07160300', '半决赛', '', '7月16日', '03:00', '亚特兰大体育场', '99胜者', '100胜者'],
+            ['07190500', '季军战', '', '7月19日', '05:00', '迈阿密体育场', '101负者', '102负者'],
+            ['07200300', '决赛', '', '7月20日', '03:00', '纽约新泽西体育场', '101胜者', '102胜者']
+        ];
+
+        let scores = {};
+        let currentStage = '全部';
+        let currentDate = '全部';
+
+        function init() {
+            loadData();
+            loadTheme();
+            renderStageTabs();
+            renderDateFilter();
+            renderMatches();
+            renderStandings();
+        }
+
+        function setTheme(theme) {
+            document.body.setAttribute('data-theme', theme);
+            localStorage.setItem('worldcup2026_theme', theme);
+            document.querySelectorAll('.theme-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelector(`.theme-btn[data-theme="${theme}"]`).classList.add('active');
+        }
+
+        function loadTheme() {
+            const savedTheme = localStorage.getItem('worldcup2026_theme') || 'classic';
+            setTheme(savedTheme);
+        }
+
+        function renderStageTabs() {
+            const stages = ['全部', '小组赛', '1/16决赛', '1/8决赛', '1/4决赛', '半决赛', '决赛'];
+            const container = document.getElementById('stage-tabs');
+            container.innerHTML = stages.map(stage => `<div class="stage-tab ${currentStage === stage ? 'active' : ''}" onclick="filterByStage('${stage}')">${stage}</div>`).join('');
+        }
+
+        function renderDateFilter() {
+            const dates = ['全部', ...new Set(matches.map(m => m[3]))];
+            const container = document.getElementById('date-list');
+            container.innerHTML = dates.map(date => `<div class="date-item ${currentDate === date ? 'active' : ''}" onclick="filterByDate('${date}')">${date}</div>`).join('');
+        }
+
+        function filterByStage(stage) {
+            currentStage = stage;
+            renderStageTabs();
+            renderMatches();
+        }
+
+        function filterByDate(date) {
+            currentDate = date;
+            renderDateFilter();
+            renderMatches();
+        }
+
+        function renderMatches() {
+            const container = document.getElementById('matches-container');
+            const filteredMatches = matches.filter(match => {
+                const [timestamp, stage, group, date, time, venue, home, away] = match;
+                const stageMatch = currentStage === '全部' || stage === currentStage || (currentStage === '半决赛' && stage === '季军战');
+                const dateMatch = currentDate === '全部' || date === currentDate;
+                return stageMatch && dateMatch;
+            });
+
+            container.innerHTML = filteredMatches.map((match, index) => {
+                const [timestamp, stage, group, date, time, venue, home, away] = match;
+                const matchId = `match-${matches.indexOf(match)}`;
+                const stageClass = {'小组赛': 'stage-group', '1/16决赛': 'stage-r16', '1/8决赛': 'stage-r8', '1/4决赛': 'stage-r4', '半决赛': 'stage-semi', '季军战': 'stage-semi', '决赛': 'stage-final'}[stage] || 'stage-group';
+                const homeFlag = flagBase64[home] ? `data:image/png;base64,${flagBase64[home]}` : '';
+                const awayFlag = flagBase64[away] ? `data:image/png;base64,${flagBase64[away]}` : '';
+
+                return `
+                    <div class="match-card glass ${stageClass}">
+                        <div class="match-header">
+                            <span class="match-stage">${stage}</span>
+                            <span>${date} ${time}</span>
+                        </div>
+                        <div class="match-body">
+                            <div class="team home">
+                                <span class="team-name">${home}</span>
+                                ${homeFlag ? `<img class="team-flag" src="${homeFlag}">` : ''}
+                            </div>
+                            <div class="score-input">
+                                <div class="score-box"><input type="number" min="0" max="99" id="${matchId}-home" value="${scores[matchId + '-home'] || ''}" onchange="updateScore('${matchId}', 'home')"></div>
+                                <span class="vs">VS</span>
+                                <div class="score-box"><input type="number" min="0" max="99" id="${matchId}-away" value="${scores[matchId + '-away'] || ''}" onchange="updateScore('${matchId}', 'away')"></div>
+                            </div>
+                            <div class="team away">
+                                ${awayFlag ? `<img class="team-flag" src="${awayFlag}">` : ''}
+                                <span class="team-name">${away}</span>
+                            </div>
+                        </div>
+                        <div class="match-info">
+                            <span class="match-info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                ${venue}
+                            </span>
+                            ${group ? `<span class="match-info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                                ${group}组
+                            </span>` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderStandings() {
+            const container = document.getElementById('standings-container');
+            const drawerContent = document.getElementById('standings-drawer-content');
+            
+            const standingsHTML = Object.keys(groups).map(groupName => {
+                const teams = groups[groupName];
+                const standings = calculateStandings(groupName, teams);
+                return `
+                    <div class="group-standings group-${groupName}">
+                        <div class="group-header">${groupName}组</div>
+                        <table class="standings-table">
+                            <thead><tr><th>球队</th><th>胜</th><th>平</th><th>负</th><th>进球</th><th>失球</th><th>净胜球</th><th>积分</th></tr></thead>
+                            <tbody>
+                                ${standings.map((team, index) => {
+                                    const teamFlag = flagBase64[team.name] ? `data:image/png;base64,${flagBase64[team.name]}` : '';
+                                    return `
+                                        <tr class="rank-${index + 1}">
+                                            <td class="team-cell">
+                                                ${teamFlag ? `<img class="team-flag" src="${teamFlag}">` : ''}
+                                                ${team.name}
+                                            </td>
+                                            <td>${team.win}</td>
+                                            <td>${team.draw}</td>
+                                            <td>${team.lose}</td>
+                                            <td>${team.goalsFor}</td>
+                                            <td>${team.goalsAgainst}</td>
+                                            <td>${team.goalDiff}</td>
+                                            <td><strong>${team.points}</strong></td>
+                                        </tr>
+                                    `;
+                                }).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+            }).join('');
+            
+            container.innerHTML = standingsHTML;
+            if (drawerContent) drawerContent.innerHTML = standingsHTML;
+        }
+
+        function calculateStandings(groupName, teams) {
+            const standings = teams.map(team => ({name: team, win: 0, draw: 0, lose: 0, goalsFor: 0, goalsAgainst: 0, goalDiff: 0, points: 0}));
+            matches.forEach((match, index) => {
+                const [timestamp, stage, group, date, time, venue, home, away] = match;
+                if (stage !== '小组赛' || group !== groupName) return;
+                const matchId = `match-${index}`;
+                const homeScore = parseInt(scores[matchId + '-home']);
+                const awayScore = parseInt(scores[matchId + '-away']);
+                if (isNaN(homeScore) || isNaN(awayScore)) return;
+                const homeTeam = standings.find(t => t.name === home);
+                const awayTeam = standings.find(t => t.name === away);
+                if (!homeTeam || !awayTeam) return;
+                homeTeam.goalsFor += homeScore;
+                homeTeam.goalsAgainst += awayScore;
+                awayTeam.goalsFor += awayScore;
+                awayTeam.goalsAgainst += homeScore;
+                if (homeScore > awayScore) { homeTeam.win++; awayTeam.lose++; }
+                else if (homeScore < awayScore) { homeTeam.lose++; awayTeam.win++; }
+                else { homeTeam.draw++; awayTeam.draw++; }
+            });
+            standings.forEach(team => { team.goalDiff = team.goalsFor - team.goalsAgainst; team.points = team.win * 3 + team.draw; });
+            standings.sort((a, b) => { if (b.points !== a.points) return b.points - a.points; if (b.goalDiff !== a.goalDiff) return b.goalDiff - a.goalDiff; return b.goalsFor - a.goalsFor; });
+            return standings;
+        }
+
+        function updateScore(matchId, side) {
+            const input = document.getElementById(`${matchId}-${side}`);
+            const value = input.value;
+            if (value !== '') scores[matchId + '-' + side] = parseInt(value);
+            else delete scores[matchId + '-' + side];
+            localStorage.setItem('worldcup2026_scores', JSON.stringify(scores));
+            renderStandings();
+        }
+
+        function saveData() {
+            localStorage.setItem('worldcup2026_scores', JSON.stringify(scores));
+            alert('✅ 数据已保存！');
+        }
+
+        function loadData() {
+            const savedScores = localStorage.getItem('worldcup2026_scores');
+            if (savedScores) {
+                scores = JSON.parse(savedScores);
+            }
+        }
+
+        function exportJSON() {
+            const dataStr = JSON.stringify(scores, null, 2);
+            const blob = new Blob([dataStr], {type: 'application/json'});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = '2026世界杯比分数据.json';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function exportExcel() {
+            let csv = '\uFEFF阶段,日期,时间,场地,小组,主队,主队进球,VS,客队进球,客队\n';
+            matches.forEach((match, index) => {
+                const [timestamp, stage, group, date, time, venue, home, away] = match;
+                const matchId = `match-${index}`;
+                const homeScore = scores[matchId + '-home'] || '';
+                const awayScore = scores[matchId + '-away'] || '';
+                csv += `${stage},${date},${time},${venue},${group},${home},${homeScore},VS,${awayScore},${away}\n`;
+            });
+            csv += '\n\n小组积分榜\n';
+            csv += '小组,球队,胜,平,负,进球,失球,净胜球,积分\n';
+            Object.keys(groups).forEach(groupName => {
+                const standings = calculateStandings(groupName, groups[groupName]);
+                standings.forEach(team => {
+                    csv += `${groupName}组,${team.name},${team.win},${team.draw},${team.lose},${team.goalsFor},${team.goalsAgainst},${team.goalDiff},${team.points}\n`;
+                });
+            });
+            const blob = new Blob([csv], {type: 'text/csv;charset=utf-8'});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = '2026世界杯赛程表.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function clearData() {
+            if (confirm('确定要清空所有数据吗？')) {
+                scores = {};
+                localStorage.removeItem('worldcup2026_scores');
+                renderMatches();
+                renderStandings();
+                alert('✅ 数据已清空！');
+            }
+        }
+
+        // 移动端控制按钮折叠
+        function toggleControls() {
+            const dropdown = document.getElementById('controls-dropdown');
+            dropdown.classList.toggle('show');
+        }
+
+        // 积分榜抽屉控制
+        function openStandingsDrawer() {
+            document.getElementById('standings-drawer').classList.add('open');
+            document.getElementById('drawer-overlay').classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeStandingsDrawer() {
+            document.getElementById('standings-drawer').classList.remove('open');
+            document.getElementById('drawer-overlay').classList.remove('show');
+            document.body.style.overflow = '';
+        }
+
+        // 点击外部关闭控制按钮菜单
+        document.addEventListener('click', function(e) {
+            const dropdown = document.getElementById('controls-dropdown');
+            const toggle = document.querySelector('.controls-toggle');
+            if (dropdown && toggle && !dropdown.contains(e.target) && !toggle.contains(e.target)) {
+                dropdown.classList.remove('show');
+            }
+        });
+
+        window.onload = init;
+    </script>
+</body>
+</html>
